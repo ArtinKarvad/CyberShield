@@ -2,8 +2,6 @@
 
 > CyberShield is a Windows desktop security console that integrates Microsoft Defender for on-demand scans and confirmed encrypted quarantine, with heuristic network monitoring.
 
-و این متن کامل را می‌توانی در فایل `README.md` مخزن قرار بدهی:
-
 ```markdown
 # CyberShield
 
