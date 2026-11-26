@@ -1,5 +1,4 @@
-Here’s the English version, ready to paste into your `README.md`:
-
+Read this text before setup:
 ```markdown
 # CyberShield
 
